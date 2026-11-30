@@ -1,16 +1,16 @@
 <!-- Header animado com capsule-render -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Robert%20Gabriel&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Software%20Developer%20%7C%20Systems%20Analyst%20%7C%20ML%20Researcher&descAlignY=58&descSize=18" alt="Robert Gabriel — Software Developer, Systems Analyst and ML Researcher" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Robert%20Gabriel&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%7C%20Applied%20AI%20%7C%20Systems%20Integration&descAlignY=58&descSize=18" alt="Robert Gabriel — Software Engineer, Applied AI and Systems Integration" />
 
 <!-- Typing SVG animado -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=720&lines=Full-Stack+Developer+%26+Systems+Analyst;Sistemas+internos+que+substituem+planilhas+%F0%9F%8F%A2;RevOps%2C+CRM+e+vendas+pelo+WhatsApp+%F0%9F%93%88;Workflows%2C+SLA%2C+aprova%C3%A7%C3%B5es+e+auditoria;OCR+e+extra%C3%A7%C3%A3o+de+documentos+sem+LLM+%F0%9F%93%84;Filas%2C+Webhooks+e+Integra%C3%A7%C3%B5es+%E2%9A%99%EF%B8%8F;ML+Researcher+%40+UFPA%2C+Brazil+%F0%9F%87%A7%F0%9F%87%B7" alt="Animated description of Robert Gabriel's technical profile" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=720&lines=Engenharia+de+Software+%26+IA+Aplicada;Sistemas+comerciais%3A+vendas+e+prospec%C3%A7%C3%A3o+%F0%9F%93%88;Seguran%C3%A7a+e+governan%C3%A7a+de+dados+%F0%9F%94%92;Integra%C3%A7%C3%A3o+ponta+a+ponta+para+PMEs+%F0%9F%8F%A2;RevOps%2C+CRM+e+vendas+pelo+WhatsApp+%F0%9F%93%88;Workflows%2C+SLA%2C+aprova%C3%A7%C3%B5es+e+auditoria;OCR+e+extra%C3%A7%C3%A3o+de+documentos+sem+LLM+%F0%9F%93%84;Filas%2C+Webhooks+e+Integra%C3%A7%C3%B5es+%E2%9A%99%EF%B8%8F;ML+Researcher+%40+UFPA%2C+Brazil+%F0%9F%87%A7%F0%9F%87%B7" alt="Animated description of Robert Gabriel's technical profile" />
 </div>
 
 <br />
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=r0bertgabriel&color=6AD3F7&style=flat-square&label=Profile+Views" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Sistemas%20Internos-6AD3F7?style=flat-square" alt="Focus: Backend and internal systems" />
+  <img src="https://img.shields.io/badge/Focus-Sistemas%20Comerciais%20%26%20IA%20Aplicada-6AD3F7?style=flat-square" alt="Focus: Commercial systems and applied AI" />
   <img src="https://img.shields.io/badge/Research-ML%20%40%20UFPA-blueviolet?style=flat-square" alt="Research: Machine Learning at UFPA" />
   <img src="https://img.shields.io/badge/Location-Bel%C3%A9m%2C%20Par%C3%A1%20%F0%9F%87%A7%F0%9F%87%B7-1a6b4a?style=flat-square" alt="Location: Belém, Pará, Brazil" />
 </div>
@@ -19,16 +19,19 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou **desenvolvedor de software** e **analista de sistemas**. Meu trabalho, na maior parte do tempo, é pegar um processo que vive em planilha, e-mail e grupo de WhatsApp e transformar em **sistema**: com regra de negócio explícita, histórico de quem fez o quê, prazo controlado e número que a gestão consegue confiar.
+Sou engenheiro de software e gosto de trabalhar no ponto em que negócio e tecnologia se encontram: entender como a empresa realmente opera, desenhar a solução e colocar o sistema para rodar em produção. Minha experiência passa por **engenharia de software**, **análise e engenharia de sistemas**, **IA aplicada** e **automação**, tanto em código quanto com ferramentas low-code como n8n, Flowise e Kestra. Uso cada uma onde ela resolve melhor.
 
-Hoje construo **sistemas internos para empresas com operação de campo e equipe comercial**: o **BrasOS**, plataforma de RevOps com vendas pelo WhatsApp, agenda de técnicos que bloqueia compromisso impossível, portal de solicitações com SLA e aprovação por alçada, controle de benefícios auditável e leitura automática de documentos fiscais. Do modelo de domínio ao deploy, passando por filas, observabilidade e a tela que o usuário final abre todo dia.
+Hoje minha atuação principal é no **desenvolvimento e integração de sistemas comerciais** voltados a vendas, prospecção e inteligência artificial: CRM, atendimento e venda pelo WhatsApp, prospecção de novos clientes a partir de dados públicos e assistentes de IA que consultam os dados da própria empresa. Tudo isso com **segurança e governança de dados** pensadas desde o início, com controle de acesso por perfil, trilha de auditoria, dados pessoais mascarados e conformidade com a LGPD.
+
+Também desenvolvo **sistemas para empresas de pequeno e médio porte**, com foco em **integração e comunicação ponta a ponta**. Na prática, é tirar a operação de planilhas, e-mails e grupos de mensagem e organizar num fluxo único, em que sistema de gestão, CRM, WhatsApp, e-mail e ferramentas internas conversam entre si e cada etapa fica registrada, do primeiro contato com o cliente até o faturamento.
 
 Em paralelo, faço **pesquisa em machine learning aplicado a redes sem fio** na Faculdade de Computação da **Universidade Federal do Pará (UFPA)** 🇧🇷.
 
 ```python
 robert = {
     "base": "Belém, Pará 🇧🇷",
-    "faz": ["sistemas internos", "RevOps e CRM", "integrações", "automação", "análise de dados"],
+    "faz": ["engenharia de software", "IA aplicada", "integração de sistemas", "automação (código e low-code)"],
+    "foco": "sistemas comerciais de vendas e prospecção, com governança de dados",
     "pesquisa": "ML para redes sem fio @ UFPA",
     "acredita_em": [
         "monólito modular antes de microsserviço",
@@ -81,8 +84,7 @@ robert = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 BrasOS: plataforma de RevOps para varejo e distribuição</h3>
-      <p><sub><strong>B</strong>razilian <strong>R</strong>elationship <strong>A</strong>cceleration, Automation &amp; <strong>S</strong>trategy <strong>O</strong>perational <strong>S</strong>ystem</sub></p>
+      <h3>📈 Plataforma de RevOps para varejo e distribuição</h3>
       <p>
         Um sistema operacional da receita: CRM e operação comercial no mesmo lugar, para <strong>distribuidoras B2B e varejo com balcão</strong>. Une contas, identidades e duplicadas numa base de clientes só, com funis, carteira por vendedor, planejador de visitas e promotoria em campo, metas e comissão sobre <strong>faturado menos devolvido</strong>, e não sobre "venda ganha".
       </p>
