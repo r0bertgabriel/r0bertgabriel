@@ -19,7 +19,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou engenheiro de software e gosto de trabalhar no ponto em que negócio e tecnologia se encontram: entender como a empresa realmente opera, desenhar a solução e colocar o sistema para rodar em produção. Minha experiência passa por **engenharia de software**, **análise e engenharia de sistemas**, **IA aplicada** e **automação**, tanto em código quanto com ferramentas low-code como n8n, Flowise e Kestra. Uso cada uma onde ela resolve melhor.
+Sou engenheiro de software e gosto de trabalhar no ponto em que negócio e tecnologia se encontram: entender como a empresa realmente opera, desenhar a solução e colocar o sistema para rodar em produção. Minha experiência passa por **engenharia de software e de dados**, **análise e engenharia de sistemas**, **IA aplicada** e **automação**, tanto em código quanto com ferramentas low-code como n8n, Flowise e Kestra. Uso cada uma onde ela resolve melhor.
 
 Hoje minha atuação principal é no **desenvolvimento e integração de sistemas comerciais** voltados a vendas, prospecção e inteligência artificial: CRM, atendimento e venda pelo WhatsApp, prospecção de novos clientes a partir de dados públicos e assistentes de IA que consultam os dados da própria empresa. Tudo isso com **segurança e governança de dados** pensadas desde o início, com controle de acesso por perfil, trilha de auditoria, dados pessoais mascarados e conformidade com a LGPD.
 
