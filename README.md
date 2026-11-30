@@ -186,7 +186,7 @@ robert = {
     <td width="50%" valign="top">
       <h3>ulanzi-linux</h3>
       <p>
-        Cliente Linux não oficial para o stream controller Ulanzi D200, feito por <strong>engenharia reversa do protocolo USB HID</strong>. Tem daemon com hot-reload, CLI, unidade systemd e editor web e desktop para a configuração em YAML.
+        Cliente Linux não oficial para o stream controller Ulanzi D200, feito por <strong>engenhariado protocolo USB HID</strong>. Tem daemon com hot-reload, CLI, unidade systemd e editor web e desktop para a configuração em YAML.
       </p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
