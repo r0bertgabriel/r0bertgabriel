@@ -3,35 +3,39 @@
 
 <!-- Typing SVG animado -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=720&lines=Engenharia+de+Software+%26+IA+Aplicada;Sistemas+comerciais%3A+vendas+e+prospec%C3%A7%C3%A3o+%F0%9F%93%88;Seguran%C3%A7a+e+governan%C3%A7a+de+dados+%F0%9F%94%92;Integra%C3%A7%C3%A3o+ponta+a+ponta+para+PMEs+%F0%9F%8F%A2;RevOps%2C+CRM+e+vendas+pelo+WhatsApp+%F0%9F%93%88;Workflows%2C+SLA%2C+aprova%C3%A7%C3%B5es+e+auditoria;OCR+e+extra%C3%A7%C3%A3o+de+documentos+sem+LLM+%F0%9F%93%84;Filas%2C+Webhooks+e+Integra%C3%A7%C3%B5es+%E2%9A%99%EF%B8%8F;ML+Researcher+%40+UFPA%2C+Brazil+%F0%9F%87%A7%F0%9F%87%B7" alt="Animated description of Robert Gabriel's technical profile" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6AD3F7&center=true&vCenter=true&random=false&width=720&lines=Engenharia+de+Software+%26+IA+Aplicada;Sistemas+para+opera%C3%A7%C3%A3o+de+campo;Agenda%2C+ordens+de+servi%C3%A7o+e+equipes+em+campo;CRM%2C+vendas+e+prospec%C3%A7%C3%A3o;Integra%C3%A7%C3%A3o+ponta+a+ponta+para+PMEs;Workflows%2C+SLA%2C+aprova%C3%A7%C3%B5es+e+auditoria;Governan%C3%A7a+de+dados+e+LGPD;ML+Researcher+%40+UFPA" alt="Animated description of Robert Gabriel's technical profile" />
 </div>
 
 <br />
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=r0bertgabriel&color=6AD3F7&style=flat-square&label=Profile+Views" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Focus-Sistemas%20Comerciais%20%26%20IA%20Aplicada-6AD3F7?style=flat-square" alt="Focus: Commercial systems and applied AI" />
+  <img src="https://img.shields.io/badge/Hoje-Elinsa%20do%20Brasil-f5a623?style=flat-square" alt="Hoje: Elinsa do Brasil" />
+  <img src="https://img.shields.io/badge/Foco-Opera%C3%A7%C3%A3o%20de%20campo%20%26%20Comercial-6AD3F7?style=flat-square" alt="Foco: operação de campo e sistemas comerciais" />
   <img src="https://img.shields.io/badge/Research-ML%20%40%20UFPA-blueviolet?style=flat-square" alt="Research: Machine Learning at UFPA" />
   <img src="https://img.shields.io/badge/Location-Bel%C3%A9m%2C%20Par%C3%A1%20%F0%9F%87%A7%F0%9F%87%B7-1a6b4a?style=flat-square" alt="Location: Belém, Pará, Brazil" />
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
-Sou engenheiro de software e gosto de trabalhar no ponto em que negócio e tecnologia se encontram: entender como a empresa realmente opera, desenhar a solução e colocar o sistema para rodar em produção. Minha experiência passa por **engenharia de software e de dados**, **análise e engenharia de sistemas**, **IA aplicada** e **automação**, tanto em código quanto com ferramentas low-code como n8n, Flowise e Kestra. Uso cada uma onde ela resolve melhor.
+Sou engenheiro de software em Belém. Trabalho com engenharia e análise de sistemas, IA aplicada e automação, às vezes em código, às vezes montando o fluxo em n8n, Flowise ou Kestra quando isso resolve mais rápido.
 
-Hoje minha atuação principal é no **desenvolvimento e integração de sistemas comerciais** voltados a vendas, prospecção e inteligência artificial: CRM, atendimento e venda pelo WhatsApp, prospecção de novos clientes a partir de dados públicos e assistentes de IA que consultam os dados da própria empresa. Tudo isso com **segurança e governança de dados** pensadas desde o início, com controle de acesso por perfil, trilha de auditoria, dados pessoais mascarados e conformidade com a LGPD.
+Hoje estou na **Elinsa do Brasil**, que presta serviço para a Equatorial Energia no Pará. Lá desenvolvo os sistemas internos da operação, e boa parte deles é para quem trabalha na rua: a agenda de técnicos e equipes, que considera o tempo de deslocamento entre cidades; o controle do benefício de alimentação, amarrado à ordem de serviço e ao ponto; e o portal onde pedidos de viagem, hospedagem, logística, manutenção e reembolso têm protocolo, SLA, aprovação por alçada e histórico de cada mudança.
 
-Também desenvolvo **sistemas para empresas de pequeno e médio porte**, com foco em **integração e comunicação ponta a ponta**. Na prática, é tirar a operação de planilhas, e-mails e grupos de mensagem e organizar num fluxo único, em que sistema de gestão, CRM, WhatsApp, e-mail e ferramentas internas conversam entre si e cada etapa fica registrada, do primeiro contato com o cliente até o faturamento.
+No lado comercial, desenvolvo e integro sistemas de vendas e prospecção: CRM, atendimento e venda pelo WhatsApp, busca de clientes novos em dados públicos (CNPJ, IBGE) e assistentes de IA que consultam os dados da própria empresa. Controle de acesso por perfil, trilha de auditoria, dados pessoais mascarados e LGPD entram desde a primeira versão.
 
-Em paralelo, faço **pesquisa em machine learning aplicado a redes sem fio** na Faculdade de Computação da **Universidade Federal do Pará (UFPA)** 🇧🇷.
+Também faço sistemas para pequenas e médias empresas que ainda tocam a operação em planilha, e-mail e grupo de WhatsApp. O trabalho é ligar sistema de gestão, CRM, WhatsApp, e-mail e ferramentas internas num fluxo só, com cada etapa registrada do primeiro contato ao faturamento.
+
+Em paralelo, pesquiso machine learning aplicado a redes sem fio na Faculdade de Computação da UFPA.
 
 ```python
 robert = {
     "base": "Belém, Pará 🇧🇷",
+    "hoje": "Elinsa do Brasil, sistemas internos da operação (Equatorial Energia, PA)",
     "faz": ["engenharia de software", "IA aplicada", "integração de sistemas", "automação (código e low-code)"],
-    "foco": "sistemas comerciais de vendas e prospecção, com governança de dados",
+    "foco": ["operação de campo", "vendas e prospecção", "governança de dados"],
     "pesquisa": "ML para redes sem fio @ UFPA",
     "acredita_em": [
         "monólito modular antes de microsserviço",
@@ -45,28 +49,30 @@ robert = {
 
 ---
 
-## 🏢 Sistemas internos que construí
+## Sistemas internos que construí
 
-> Projetos de uso interno, por isso sem código público e sem nome de cliente. O que dá pra mostrar é o problema, a solução e as decisões técnicas.
+> São sistemas de uso interno, então não têm código público. Aqui vão o problema, a solução e as decisões técnicas.
+
+### Operação e processos internos
 
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🏛️ Portal corporativo: de fila de solicitações a plataforma interna</h3>
+      <h4>Portal corporativo: de fila de solicitações a plataforma interna</h4>
       <p>
-        Começou como um portal para tirar os pedidos internos (viagem, hospedagem, alimentação, logística, manutenção, reembolso e outros) da planilha e do e-mail: cada pedido ganha <strong>protocolo, fila priorizada por SLA e risco, aprovação por nível e alçada de valor</strong> e auditoria de toda transição de status. Em volta desse núcleo foram nascendo os módulos que a empresa usava espalhados em várias ferramentas:
+        Começou como um portal para tirar os pedidos internos (viagem, hospedagem, alimentação, logística, manutenção, reembolso e outros) da planilha e do e-mail. Cada pedido ganha <strong>protocolo, fila priorizada por SLA e risco, aprovação por nível e alçada de valor</strong>, e toda mudança de status fica auditada. Em volta desse núcleo foram nascendo os módulos que a empresa usava espalhados em várias ferramentas:
       </p>
       <ul>
         <li><strong>Chat interno</strong> com canais, threads, enquetes, fórum e <em>canvas</em> (documentos colaborativos dentro da conversa, com versões e comentários).</li>
-        <li><strong>Wiki e central de conhecimento</strong> com espaços, revisões, revisão periódica de conteúdo, confirmação de leitura e <strong>áudio dos artigos gerado localmente</strong> (TTS com Piper).</li>
+        <li><strong>Wiki e central de conhecimento</strong> com espaços, revisões, revisão periódica de conteúdo, confirmação de leitura e áudio dos artigos gerado localmente (TTS com Piper).</li>
         <li><strong>Gestão de trabalho</strong>: projetos, quadros, tarefas com dependências e recorrência, planejamento, reuniões com pauta e ata em PDF, retrospectivas, metas e o "meu dia" de cada pessoa.</li>
-        <li><strong>Assistente de IA</strong> que responde com base na wiki e nas solicitações do usuário (busca semântica com embeddings, citação das fontes e registro das perguntas sem resposta), além de servidor MCP.</li>
-        <li><strong>Leitura de notas fiscais</strong> num serviço Python isolado, sem acesso à internet: lê o XML pelo schema, o PDF pelo texto e só usa <strong>OCR (PaddleOCR)</strong> em foto e PDF escaneado. Confere os campos contra a chave de acesso e fecha os totais antes de aceitar.</li>
+        <li><strong>Assistente de IA</strong> que responde com base na wiki e nas solicitações do usuário, com busca semântica por embeddings, citação das fontes e registro das perguntas que ficaram sem resposta. Também expõe um servidor MCP.</li>
+        <li><strong>Leitura de notas fiscais</strong> num serviço Python isolado, sem acesso à internet. O XML é lido pelo schema, o PDF pelo texto, e o OCR (PaddleOCR) só entra para foto e PDF escaneado. Antes de aceitar a nota, o serviço confere os campos contra a chave de acesso e fecha os totais.</li>
         <li><strong>Formulários</strong> com distribuição, aprovação de respostas e webhooks; <strong>trilhas de aprendizagem</strong> com certificado; <strong>mapeamento de processos</strong> com construtor de workflows; melhoria contínua no formato A3.</li>
         <li><strong>Chamados e ativos de TI</strong> sincronizados com o GLPI, headcount, contratos, fornecedores, qualidade de dados e painéis de saúde operacional e gargalos de capacidade.</li>
       </ul>
       <p>
-        Por baixo: monólito modular com fronteiras entre módulos verificadas, workers separados da API, API pública com contrato OpenAPI e tokens com escopo, login com Microsoft Entra ID, anexos em MinIO, tempo real com Socket.IO e rastreamento ponta a ponta com OpenTelemetry e SigNoz. No pipeline de segurança, varredura de vulnerabilidades com Trivy e OWASP ZAP.
+        A base é um monólito modular com fronteiras entre módulos verificadas, workers separados da API, API pública com contrato OpenAPI e tokens com escopo, login com Microsoft Entra ID, anexos em MinIO, tempo real com Socket.IO e rastreamento ponta a ponta com OpenTelemetry e SigNoz. O pipeline roda varredura de vulnerabilidades com Trivy e OWASP ZAP.
       </p>
       <p>
         <img src="https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
@@ -84,12 +90,52 @@ robert = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 Plataforma de RevOps para varejo e distribuição</h3>
+      <h4>Agenda de operações de campo</h4>
       <p>
-        Um sistema operacional da receita: CRM e operação comercial no mesmo lugar, para <strong>distribuidoras B2B e varejo com balcão</strong>. Une contas, identidades e duplicadas numa base de clientes só, com funis, carteira por vendedor, planejador de visitas e promotoria em campo, metas e comissão sobre <strong>faturado menos devolvido</strong>, e não sobre "venda ganha".
+        Agenda de técnicos e equipes de campo. O sistema <strong>não deixa salvar um compromisso impossível</strong>: bloqueia horário sobreposto e trajeto entre cidades sem tempo de deslocamento suficiente (usa uma matriz de viagem), e controla a capacidade de cada colaborador.
       </p>
       <p>
-        O WhatsApp é parte do fluxo: atendimento com IA, transcrição local dos áudios, orçamento e pedido montados dentro da conversa. Por cima disso, RFM, churn, reposição preditiva e prospecção de clientes novos na base pública de CNPJ cruzada com IBGE e Google Maps. CPF guardado como HMAC e mascarado na tela, nos logs e no que vai pra IA (LGPD).
+        Em volta da agenda fica o que a operação usa no dia a dia: confirmação automática com o cliente por WhatsApp, ponto eletrônico, checklists, tickets, aprovações, patrimônio, treinamentos, comunicados, assinatura eletrônica de documentos, relatórios em PDF e Excel, PWA com push e um assistente de IA via MCP. Backend em DDD, com auditoria de cada alteração.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+        <img src="https://img.shields.io/badge/TypeORM-E83524?style=flat-square&logo=typeorm&logoColor=white" alt="TypeORM" />
+        <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
+        <img src="https://img.shields.io/badge/BullMQ-DC382D?style=flat-square&logo=redis&logoColor=white" alt="BullMQ" />
+        <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white" alt="Material UI" />
+        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>Benefício de alimentação para equipes de campo</h4>
+      <p>
+        Controla o benefício de alimentação de quem trabalha em campo. Cada refeição reembolsada precisa estar ligada a <strong>uma ordem de serviço, um registro de ponto e uma distância</strong>, e o saldo de cada colaborador funciona como um <strong>ledger auditável</strong>, lançamento a lançamento.
+      </p>
+      <p>
+        Arquitetura em contextos delimitados, com um teste que <strong>quebra o build</strong> se um módulo invadir a fronteira de outro. Outbox transacional no Postgres, worker separado da API e testes rodando contra Postgres e Redis reais.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/PostgreSQL_17-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+        <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+### Comercial e financeiro
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Plataforma de RevOps para varejo e distribuição</h4>
+      <p>
+        CRM e operação comercial no mesmo sistema, para <strong>distribuidoras B2B e varejo com balcão</strong>. Junta contas, identidades e cadastros duplicados numa base de clientes só, com funis, carteira por vendedor, planejador de visitas, promotoria em campo, metas e comissão calculada sobre o <strong>faturado menos o devolvido</strong>.
+      </p>
+      <p>
+        No WhatsApp, o atendimento tem IA, transcrição local dos áudios e montagem de orçamento e pedido dentro da conversa. Por cima disso vêm RFM, churn, reposição preditiva e prospecção de clientes novos na base pública de CNPJ cruzada com IBGE e Google Maps. O CPF é guardado como HMAC e aparece mascarado na tela, nos logs e no que vai para a IA (LGPD).
       </p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
@@ -101,47 +147,12 @@ robert = {
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📅 Agenda de operações de campo</h3>
+      <h4>Extração de boletos e NF-e</h4>
       <p>
-        Agenda de técnicos e equipes que <strong>se recusa a salvar um compromisso impossível</strong>: bloqueia sobreposição de horário e trajeto entre cidades sem tempo de deslocamento suficiente (matriz de viagem), e controla a capacidade de cada colaborador.
+        Lê boletos e notas fiscais em PDF ou foto e valida os dados bancários por regra: módulo 10 e 11, fator de vencimento FEBRABAN e conferência cruzada entre código de barras e linha digitável.
       </p>
       <p>
-        Em volta da agenda ficam o que a operação usa no dia a dia: confirmação automática com o cliente por WhatsApp, ponto eletrônico, checklists, tickets, aprovações, patrimônio, treinamentos, comunicados, assinatura eletrônica de documentos, relatórios em PDF e Excel, PWA com push e um assistente de IA via MCP. Backend em DDD, com auditoria de cada alteração.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/TypeORM-E83524?style=flat-square&logo=typeorm&logoColor=white" alt="TypeORM" />
-        <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
-        <img src="https://img.shields.io/badge/BullMQ-DC382D?style=flat-square&logo=redis&logoColor=white" alt="BullMQ" />
-        <img src="https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white" alt="Material UI" />
-        <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🍽️ Gestão de benefício para equipes de campo</h3>
-      <p>
-        Controle do benefício de alimentação de quem trabalha em campo. Cada refeição reembolsada precisa ser justificada por uma <strong>ordem de serviço, um ponto e uma distância</strong>, e o saldo de cada colaborador funciona como um <strong>ledger auditável</strong>, lançamento a lançamento.
-      </p>
-      <p>
-        Arquitetura em contextos delimitados, com um teste que <strong>falha o build</strong> se um módulo invadir a fronteira de outro. Outbox transacional no Postgres, worker separado da API e suíte de testes rodando contra Postgres e Redis reais.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/PostgreSQL_17-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-        <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
-        <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧾 Extração de boletos e NF-e sem alucinação</h3>
-      <p>
-        Ingestão de boletos e notas fiscais em PDF ou foto, com <strong>validação bancária determinística</strong>: módulo 10 e 11, fator de vencimento FEBRABAN e conferência cruzada entre código de barras e linha digitável. Nada de LLM decidindo valor de boleto.
-      </p>
-      <p>
-        Fotos passam por um filtro de qualidade e por normalização com OpenCV (perspectiva, rotação, contraste) antes do OCR local com PaddleOCR. Bloqueio de duplicidade por hash e por código de barras, e dashboard com KPIs, evolução mensal e auditoria de anomalias.
+        Antes do OCR local com PaddleOCR, as fotos passam por um filtro de qualidade e por correção de perspectiva, rotação e contraste com OpenCV. Duplicidade é bloqueada por hash e por código de barras, e um dashboard mostra KPIs, evolução mensal e as anomalias encontradas.
       </p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
@@ -156,12 +167,12 @@ robert = {
 
 ---
 
-## 🚀 Outros projetos
+## Outros projetos
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 API SaaS multi-tenant para catálogos</h3>
+      <h3>API SaaS multi-tenant para catálogos</h3>
       <p>
         API para catálogos de produtos de varejo e atacado, com isolamento por tenant, <strong>busca semântica (pgvector) e full-text (Meilisearch)</strong>, gestão de estoque e descontos, workers com BullMQ e servidor MCP para que LLMs consultem o catálogo.
       </p>
@@ -173,7 +184,7 @@ robert = {
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🎛️ ulanzi-deck-linux</h3>
+      <h3>ulanzi-linux</h3>
       <p>
         Cliente Linux não oficial para o stream controller Ulanzi D200, feito por <strong>engenharia reversa do protocolo USB HID</strong>. Tem daemon com hot-reload, CLI, unidade systemd e editor web e desktop para a configuração em YAML.
       </p>
@@ -188,7 +199,7 @@ robert = {
 
 ---
 
-## 🛠️ Tech stack
+## Tech stack
 
 **Linguagens**
 
@@ -275,7 +286,7 @@ robert = {
 
 ---
 
-## 📊 GitHub
+## GitHub
 
 <!--
   Cards gerados como SVG estático pelo workflow .github/workflows/profile-cards.yml,
@@ -296,7 +307,7 @@ robert = {
 
 ---
 
-## 🔗 Contato
+## Contato
 
 <div align="center">
   <a href="https://github.com/r0bertgabriel">
