@@ -51,7 +51,6 @@ robert = {
 
 ## Sistemas internos que construí
 
-> São sistemas de uso interno, então não têm código público. Aqui vão o problema, a solução e as decisões técnicas.
 
 ### Operação e processos internos
 
